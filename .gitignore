@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode user state (per-machine, per-user — never useful in a repo)
+xcuserdata/
+*.xcuserstate
+
+# Build products
+build/
+DerivedData/
+
+# Personal configuration — your gist address lives here; it must never reach GitHub
+Config.swift
+
+# Local backups
+*.bak-*
+_asset_backups/

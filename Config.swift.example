@@ -1,0 +1,17 @@
+//
+//  Config.swift — TEMPLATE
+//
+//  The app and the widget each need a copy of this file:
+//    1. Copy this file to  ClaudeMeter/Config.swift
+//    2. Copy this file to  ClaudeMeterWidget/Config.swift
+//    3. In both copies, replace the URL below with YOUR gist's raw link.
+//  (Or just run  scripts/setup-gist.sh  — it does all three steps for you.)
+//
+//  Config.swift is gitignored, so your personal URL never ends up on GitHub.
+//
+
+enum GistConfig {
+    /// The RAW link to claudemeter.json in YOUR secret gist. It looks like:
+    /// https://gist.githubusercontent.com/<your-github-username>/<gist-id>/raw/claudemeter.json
+    static let rawURL = "https://gist.githubusercontent.com/YOUR-USERNAME/YOUR-GIST-ID/raw/claudemeter.json"
+}
